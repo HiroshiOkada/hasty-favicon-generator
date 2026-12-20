@@ -2,6 +2,7 @@
   "name": "fake-icon-generator",
   "version": "0.1.1",
   "private": true,
+  "homepage": "https://hiroshiokada.github.io/hasty-favicon-generator/",
   "dependencies": {
     "base64-js": "^1.3.0",
     "har-validator": "^5.1.3",
