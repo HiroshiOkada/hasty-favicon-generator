@@ -2,6 +2,7 @@ import {
   dataURIToArrayBuffer,
   arrayBufferTodataURI,
   createIconFromPngs,
+  escapeHtml,
 } from './index'
 import {
   ICON16_BASE64,
@@ -37,6 +38,14 @@ describe('dataURIToArrayBuffer and arrayBufferTodataURI', () => {
       const outDataURI = arrayBufferTodataURI('image/png', buf)
       expect(outDataURI).toBe(inDataURI)
     })
+  })
+})
+
+describe('escapeHtml', () => {
+  it('should escape special characters', () => {
+    expect(escapeHtml(`<script>&"'</script>`)).toBe(
+      '&lt;script&gt;&amp;&quot;&#39;&lt;/script&gt;',
+    )
   })
 })
 

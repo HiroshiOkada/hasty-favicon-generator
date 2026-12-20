@@ -91,7 +91,7 @@ export function getImageWatcher(store) {
     zip.file('site.webmanifest', createSiteWebmanifest(caption, fillColor))
     zip.file('index.html', createIndexHtml(caption, fillColor))
 
-    zip
+    return zip
       .generateAsync({ type: 'arraybuffer' })
       .then(data => store.dispatch(setDownloadData(data)))
   }

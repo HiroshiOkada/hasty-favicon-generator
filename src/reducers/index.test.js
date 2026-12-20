@@ -57,7 +57,15 @@ describe('clearImages', () => {
     expect(
       theApp({ [IMAGES]: { 16: '111', 32: '222' } }, clearImages()),
     ).toEqual({
-      [IMAGES]: { 16: null, 24: null, 32: null, 64: null },
+      [IMAGES]: {
+        16: null,
+        32: null,
+        48: null,
+        96: null,
+        180: null,
+        192: null,
+        512: null,
+      },
     })
   })
 })
