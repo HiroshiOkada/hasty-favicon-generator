@@ -8,4 +8,4 @@
 - [x] 新仕様に合わせてユニットテストを更新・追加する
 - [x] ローカルでテスト・ビルド・`npm audit` を確認する
 - [x] GitHub Actions の Node.js バージョンとビルド成果物パスを更新する
-- [ ] 統合確認として GitHub Actions 実行と GitHub Pages 配信を確認する
+- [x] 統合確認として GitHub Actions 実行と GitHub Pages 配信を確認する
