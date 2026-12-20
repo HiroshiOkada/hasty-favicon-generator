@@ -63,6 +63,15 @@ export function arrayBufferTodataURI(mime, buf) {
   return `data:${mime};base64,${data}`
 }
 
+export function escapeHtml(value) {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;')
+}
+
 export function getMessage(tag) {
   const lang = window.navigator.language.match(/^ja/) ? 'ja' : 'en'
   const message = {

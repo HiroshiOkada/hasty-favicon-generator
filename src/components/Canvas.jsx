@@ -50,9 +50,9 @@ class Canvas extends Component {
   }
 
   render() {
-    const { size, id } = this.props
+    const { size, id, hidden } = this.props
     return (
-      <div className="Canvas" id={id}>
+      <div className="Canvas" id={id} hidden={hidden}>
         <canvas
           width={size}
           height={size}
@@ -86,6 +86,7 @@ Canvas.propTypes = {
   }).isRequired,
   size: PropTypes.number.isRequired,
   id: PropTypes.string.isRequired,
+  hidden: PropTypes.bool,
   textColor: PropTypes.string.isRequired,
   fillColor: PropTypes.string.isRequired,
   putImage: PropTypes.func.isRequired,

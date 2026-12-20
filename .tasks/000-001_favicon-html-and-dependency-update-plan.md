@@ -4,7 +4,7 @@
 
 - [x] Vite + Vitest のビルド・テスト基盤へ移行し、直接依存ライブラリを最新化する
 - [x] アプリ本体の HTML ヘッダー・Manifest・公開アイコンを現行仕様に更新する
-- [ ] favicon の生成サイズ、HTML ヘッダー、Web App Manifest の出力を更新する
+- [x] favicon の生成サイズ、HTML ヘッダー、Web App Manifest の出力を更新する
 - [ ] 新仕様に合わせてユニットテストを更新・追加する
 - [ ] ローカルでテスト・ビルド・`npm audit` を確認する
 - [ ] GitHub Actions の Node.js バージョンとビルド成果物パスを更新する

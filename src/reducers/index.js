@@ -9,6 +9,7 @@ import {
   CHANGE_FONT_SCALE,
 } from '../actions/'
 import { getMessage } from '../utils'
+import { createEmptyImages } from '../icons'
 
 export const CAPTION = 'caption'
 export const OFFSETS = 'offsets'
@@ -24,7 +25,7 @@ const initialState = {
   [FONT_SCALE]: 100,
   [TEXT_COLOR]: '#ff0000',
   [FILL_COLOR]: '#00ff00',
-  [IMAGES]: { 16: null, 24: null, 32: null, 64: null },
+  [IMAGES]: createEmptyImages(),
   [DOWNLOAD_DATA]: null,
 }
 
@@ -41,7 +42,7 @@ const theApp = (state = initialState, action) => {
     case CLEAR_IMAGES:
       return {
         ...state,
-        [IMAGES]: { 16: null, 24: null, 32: null, 64: null },
+        [IMAGES]: createEmptyImages(),
       }
     case ADD_UPDATE_IMAGE:
       return {

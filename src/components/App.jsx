@@ -18,10 +18,12 @@ class App extends Component {
       <div className="App">
         <h1>{getMessage('title')}</h1>
         <Canvas size={180} id="Touch180" />
-        <Canvas size={64} id="Favicon64" />
+        <Canvas size={96} id="Favicon96" />
+        <Canvas size={48} id="Favicon48" />
         <Canvas size={32} id="Favicon32" />
-        <Canvas size={24} id="Favicon24" />
         <Canvas size={16} id="Favicon16" />
+        <Canvas size={192} id="Icon192" hidden />
+        <Canvas size={512} id="Icon512" hidden />
         <Caption />
         <Download />
         <Adjuster />
